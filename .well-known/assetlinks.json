@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.meemacademy.emaktab",
+      "sha256_cert_fingerprints": ["8E:26:9F:62:19:32:78:1D:F1:F9:8E:87:C8:1E:EF:34:B2:7C:C9:6E:E9:EE:5C:5F:B2:A6:CC:F6:9D:48:67:65"]
+    }
+  }
+]
