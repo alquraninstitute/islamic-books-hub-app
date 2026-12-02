@@ -24,10 +24,10 @@
   }
  ],
  "lang": "ur",
- "name": "Islamic Books Hub — Digital Islamic Books Library",
+ "name": "eMaktab",
  "orientation": "portrait",
  "scope": "./",
- "short_name": "Islamic Books Hub",
+ "short_name": "eMaktab",
  "start_url": "./index.html",
  "theme_color": "#0b4a94"
 }
